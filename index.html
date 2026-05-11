@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio Landing Page</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+  <!-- Navbar -->
+  <nav class="bg-white shadow-md fixed w-full top-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-blue-600">MyPortfolio</h1>
+      <ul class="flex gap-6 font-medium">
+        <li><a href="#home" class="hover:text-blue-600">Home</a></li>
+        <li><a href="#about" class="hover:text-blue-600">About</a></li>
+        <li><a href="#projects" class="hover:text-blue-600">Projects</a></li>
+        <li><a href="#contact" class="hover:text-blue-600">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="h-screen flex items-center justify-center bg-gradient-to-r from-blue-500 to-indigo-600 text-white text-center px-6">
+    <div>
+      <h2 class="text-5xl font-bold mb-4">Hi, I'm Alex</h2>
+      <p class="text-lg mb-6">Frontend Developer & UI Designer</p>
+      <button class="bg-white text-blue-600 px-6 py-3 rounded-full font-semibold hover:bg-gray-200 transition">
+        View My Work
+      </button>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-20 px-6 bg-white">
+    <div class="max-w-5xl mx-auto text-center">
+      <h2 class="text-4xl font-bold mb-6">About Me</h2>
+      <p class="text-lg text-gray-600 leading-relaxed">
+        I create responsive and modern websites using HTML, Tailwind CSS, Bootstrap, and JavaScript.
+        Passionate about building beautiful UI and smooth user experiences.
+      </p>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="py-20 px-6 bg-gray-100">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-4xl font-bold text-center mb-12">Projects</h2>
+
+      <div class="grid md:grid-cols-3 gap-8">
+
+        <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:scale-105 transition duration-300">
+          <img src="https://picsum.photos/400/250?1" alt="Project" class="w-full">
+          <div class="p-6">
+            <h3 class="text-2xl font-semibold mb-2">E-Commerce UI</h3>
+            <p class="text-gray-600">Modern online shopping website design.</p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:scale-105 transition duration-300">
+          <img src="https://picsum.photos/400/250?2" alt="Project" class="w-full">
+          <div class="p-6">
+            <h3 class="text-2xl font-semibold mb-2">Travel Website</h3>
+            <p class="text-gray-600">Responsive travel booking landing page.</p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:scale-105 transition duration-300">
+          <img src="https://picsum.photos/400/250?3" alt="Project" class="w-full">
+          <div class="p-6">
+            <h3 class="text-2xl font-semibold mb-2">Food Delivery App</h3>
+            <p class="text-gray-600">Clean and attractive food ordering UI.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-20 px-6 bg-white">
+    <div class="max-w-3xl mx-auto text-center">
+      <h2 class="text-4xl font-bold mb-6">Contact Me</h2>
+
+      <form class="space-y-4">
+        <input type="text" placeholder="Your Name"
+          class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500">
+
+        <input type="email" placeholder="Your Email"
+          class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500">
+
+        <textarea rows="5" placeholder="Your Message"
+          class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+
+        <button class="bg-blue-600 text-white px-8 py-3 rounded-lg hover:bg-blue-700 transition">
+          Send Message
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white text-center py-6">
+    <p>© 2026 MyPortfolio. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
